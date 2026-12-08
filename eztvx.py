@@ -207,7 +207,7 @@ class eztvx(object):
             'leech':      int(torrent.get('peers', 0)),
             'engine_url': self.url,
             'desc_link':  torrent.get('episode_url', self.url),
-            'pub_date':   torrent.get('date_released_unix', self.url),
+            'pub_date':   torrent.get('date_released_unix', ''),
         }
         prettyPrinter(result)
 
