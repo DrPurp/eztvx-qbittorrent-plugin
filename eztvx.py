@@ -1,4 +1,4 @@
-#VERSION: 3.20
+#VERSION: 3.21
 #AUTHORS: DrPurp (Updated)
 
 import json
@@ -207,6 +207,7 @@ class eztvx(object):
             'leech':      int(torrent.get('peers', 0)),
             'engine_url': self.url,
             'desc_link':  torrent.get('episode_url', self.url),
+            'pub_date':   torrent.get('date_released_unix', ''),
         }
         prettyPrinter(result)
 
